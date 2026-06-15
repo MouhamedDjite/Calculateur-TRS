@@ -1,0 +1,9 @@
+1️⃣ Activer l'environnement virtuel
+powershell
+
+C:\Users\HP\OneDrive\Desktop\Python\env\Scripts\Activate.ps1
+
+2️⃣ Lancer l'application
+powershell
+
+streamlit run "C:\Users\HP\OneDrive\Desktop\Python\trs_app (4).py"
